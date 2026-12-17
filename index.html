@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>The Boardwalk Shopping Village · Negril, Jamaica</title>
+<meta name="description" content="Shop, dine and unwind at The Boardwalk Shopping Village in Negril, Jamaica. Store directory, interactive map, events, offers and visitor info.">
+<link rel="icon" href="assets/favicon.png">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Caveat:wght@600&family=Fraunces:opsz,wght@9..144,600;9..144,700;9..144,800&family=Nunito+Sans:wght@400;600;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+<a class="sr" href="#main">Skip to content</a>
+
+<div class="util">
+  <div class="wrap">
+    <div class="util-l">
+      <span class="pill" id="openPill"><i></i><span id="openTxt">Open now</span></span>
+      <span class="hide-s" id="todayHrs"></span>
+      <span class="hide-s" id="wx">☀️ 31°C · Sunny</span>
+    </div>
+    <div class="util-r">
+      <a href="#/visit">📍 Norman Manley Blvd, Negril</a>
+      <a class="hide-s" href="tel:+18765550142">📞 +1 (876) 555-0142</a>
+    </div>
+  </div>
+</div>
+
+<header class="main">
+  <div class="wrap">
+    <a class="logo" href="#/" aria-label="The Boardwalk Shopping Village — home"><img src="assets/logo.png" alt="The Boardwalk Shopping Village"></a>
+    <nav class="primary" aria-label="Main">
+      <div class="dd"><button type="button" aria-haspopup="true">Shop ▾</button><div class="dd-menu" id="ddShop"></div></div>
+      <a href="#/dining" data-nav="dining">Dine</a>
+      <a href="#/map" data-nav="map">Map</a>
+      <a href="#/events" data-nav="events">Events</a>
+      <a href="#/offers" data-nav="offers">Offers</a>
+      <div class="dd"><button type="button" aria-haspopup="true">Visit ▾</button>
+        <div class="dd-menu"><a href="#/visit">🕘 Hours & Getting Here</a><a href="#/visit/services">🛎️ Guest Services</a><a href="#/visit/faq">❓ FAQs</a><a href="#/gift">🎁 Gift Cards</a><a href="#/about">🌴 About Us</a><a href="#/contact">✉️ Contact</a></div></div>
+    </nav>
+    <div class="hdr-actions">
+      <button class="icon-btn" id="btnSearch" aria-label="Search">🔍</button>
+      <a class="icon-btn" href="#/favorites" aria-label="My Favorites">♥<span class="badge" id="favCount" hidden>0</span></a>
+      <a class="btn btn-sun btn-sm hide-s" href="#/map" style="margin-left:6px">Find a Store</a>
+      <button class="icon-btn burger" id="btnBurger" aria-label="Menu">☰</button>
+    </div>
+  </div>
+</header>
+
+<div class="drawer" id="drawer">
+  <div class="scrim" data-close></div>
+  <div class="panel">
+    <div style="display:flex;justify-content:space-between;align-items:center;margin-bottom:10px"><img src="assets/logo.png" alt="" style="height:50px"><button class="icon-btn" data-close aria-label="Close">✕</button></div>
+    <a href="#/stores">Shop · Store Directory</a><a href="#/dining">Dine</a><a href="#/map">Map</a><a href="#/events">Events</a><a href="#/offers">Offers</a>
+    <a href="#/visit">Hours & Getting Here</a><a href="#/visit/services">Guest Services</a><a href="#/gift">Gift Cards</a><a href="#/favorites">♥ My Favorites</a><a href="#/about">About</a><a href="#/contact">Contact</a><a href="#/leasing">Lease With Us</a>
+  </div>
+</div>
+
+<div class="search-ov" id="searchOv" role="dialog" aria-label="Search">
+  <div class="search-box">
+    <div style="display:flex;gap:10px;align-items:center"><input id="sInput" type="search" placeholder="Search stores, food, events, offers…" autocomplete="off"><button class="icon-btn" data-close aria-label="Close search">✕</button></div>
+    <div class="chips" style="margin-top:12px" id="sChips"></div>
+    <div class="s-res" id="sRes"></div>
+  </div>
+</div>
+
+<main id="main" tabindex="-1"></main>
+
+<section class="news">
+  <div class="wrap">
+    <div><span class="script" style="color:var(--navy)">Stay in the loop</span><h2>Join Boardwalk Rewards</h2><p style="margin:.3em 0 0">Events, new stores and exclusive offers — straight to your inbox.</p></div>
+    <form id="newsForm"><input type="email" required placeholder="Your email address" aria-label="Email"><button class="btn btn-pri">Sign me up</button></form>
+  </div>
+</section>
+
+<footer class="foot">
+  <div class="wrap">
+    <div class="foot-g">
+      <div>
+        <a class="logo-w" href="#/"><img src="assets/logo.png" alt="The Boardwalk Shopping Village"></a>
+        <p>Negril's open-air shopping, dining & entertainment village — steps from Seven Mile Beach.</p>
+        <div class="social"><a href="#" data-soon aria-label="Instagram">IG</a><a href="#" data-soon aria-label="Facebook">f</a><a href="#" data-soon aria-label="TripAdvisor">TA</a><a href="#" data-soon aria-label="YouTube">▶</a></div>
+      </div>
+      <div><h4>Explore</h4><a href="#/stores">Store Directory</a><a href="#/dining">Dining</a><a href="#/map">Village Map</a><a href="#/events">Events</a><a href="#/offers">Offers</a><a href="#/gift">Gift Cards</a></div>
+      <div><h4>Visit</h4><a href="#/visit">Hours & Directions</a><a href="#/visit/services">Guest Services</a><a href="#/visit/faq">FAQs</a><a href="#/about">About Us</a><a href="#/leasing">Lease With Us</a><a href="#/contact">Contact</a></div>
+      <div><h4>Hours (sample)</h4><p style="margin:0">Mon–Thu 9 AM – 8 PM<br>Fri–Sat 9 AM – 9 PM<br>Sun 10 AM – 6 PM</p><h4 style="margin-top:18px">Find us</h4><p style="margin:0">Norman Manley Boulevard<br>Negril, Westmoreland, Jamaica</p></div>
+    </div>
+    <div class="fine"><span>© 2026 The Boardwalk Shopping Village. Design mockup — all tenants, hours, prices and events are placeholder content.</span><span><a href="#/credits" style="display:inline">Photo credits</a> · <a href="#/privacy" style="display:inline">Privacy</a> · <a href="#/privacy" style="display:inline">Terms</a></span></div>
+  </div>
+</footer>
+
+<button class="to-top" id="toTop" aria-label="Back to top">↑</button>
+<div class="modal" id="modal"><div class="box"><button class="x" data-close aria-label="Close">✕</button><div id="modalBody"></div></div></div>
+<div class="toast" id="toast" role="status"></div>
+
+<script src="js/data.js"></script>
+<script src="js/app.js"></script>
+</body>
+</html>
